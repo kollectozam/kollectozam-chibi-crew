@@ -1,0 +1,92 @@
+{
+  "_comment": "Source of truth for every artwork slot used by Kollectozam Chibi Crew compositions. Edit this file, then run `node tools/scan-assets.mjs` to regenerate assets/asset-registry.js and production manifests. Approved artwork is locked: slots take direct crops or cutouts of the approved originals only. No redraws, no regeneration, no horizontal flips of anything carrying an emblem or text.",
+  "approvalSource": "Notion: Kollectozam Chibi Crew — Colouring Book Vol. 1 (Approved character baseline; artworks approved 5 December 2026; direct-composite rule recorded 6 December 2026)",
+  "slots": {
+    "zam-card": {
+      "kind": "character",
+      "character": "Zam",
+      "label": "Zam · holding card",
+      "file": "assets/characters/zam_card.png",
+      "approvedOriginal": "zam_s_colorful_ninja_character_sheet.png",
+      "extraction": "Transparent cutout of one full-body Zam pose that holds the yellow treasure card, cropped from the approved sheet without retouching.",
+      "palette": ["#7B4FC9", "#2B2140", "#FFD23F"],
+      "box": [420, 540],
+      "needsDecision": false
+    },
+    "zam-free": {
+      "kind": "character",
+      "character": "Zam",
+      "label": "Zam · hands free",
+      "file": "assets/characters/zam_free.png",
+      "approvedOriginal": "zam_s_colorful_ninja_character_sheet.png",
+      "extraction": "Transparent cutout of a full-body Zam pose WITHOUT the card in hand, cropped from the approved sheet.",
+      "palette": ["#7B4FC9", "#2B2140", "#C0C0C8"],
+      "box": [420, 540],
+      "needsDecision": true,
+      "decision": "If no approved Zam pose without the card exists, the user must approve either (a) a clean-plate removal of the card from one approved pose, or (b) keeping the card-holding pose and covering the hand with the flying prop at the moment of the gust."
+    },
+    "mimi-crayon": {
+      "kind": "character",
+      "character": "Mimi",
+      "label": "Mimi · with crayon",
+      "file": "assets/characters/mimi_crayon.png",
+      "approvedOriginal": "mimi_the_magical_bunny_artist.png",
+      "extraction": "Transparent cutout of the full-body Mimi pose holding her giant crayon, cropped from the approved artwork without retouching.",
+      "palette": ["#FF9CC7", "#2B2140", "#C8B6F2"],
+      "box": [400, 580],
+      "needsDecision": false
+    },
+    "mimi-free": {
+      "kind": "character",
+      "character": "Mimi",
+      "label": "Mimi · hands free",
+      "file": "assets/characters/mimi_free.png",
+      "approvedOriginal": "mimi_the_magical_bunny_artist.png",
+      "extraction": "Transparent cutout of a full-body Mimi pose WITHOUT the crayon, cropped from the approved artwork.",
+      "palette": ["#FF9CC7", "#2B2140", "#C8B6F2"],
+      "box": [400, 580],
+      "needsDecision": true,
+      "decision": "Same as zam-free: approve a crayon-free pose from the approved artwork, or a clean-plate edit of one approved pose."
+    },
+    "prop-card": {
+      "kind": "prop",
+      "character": "Zam",
+      "label": "Treasure card",
+      "file": "assets/props/treasure_card.png",
+      "approvedOriginal": "zam_s_colorful_ninja_character_sheet.png",
+      "extraction": "Transparent crop of the yellow treasure card exactly as drawn in the approved Zam artwork. Never mirror it.",
+      "palette": ["#FFD23F", "#C99700"],
+      "box": [120, 168],
+      "needsDecision": true,
+      "decision": "Approve the card crop as a stand-alone prop (it is partly covered by Zam's hand in the original, so a small completion may be needed and must be approved)."
+    },
+    "prop-crayon": {
+      "kind": "prop",
+      "character": "Mimi",
+      "label": "Giant crayon",
+      "file": "assets/props/giant_crayon.png",
+      "approvedOriginal": "mimi_the_magical_bunny_artist.png",
+      "extraction": "Transparent crop of Mimi's giant crayon exactly as drawn in the approved artwork, laid horizontally (rotate, do not redraw).",
+      "palette": ["#FF7BB0", "#B9406F"],
+      "box": [330, 70],
+      "needsDecision": true,
+      "decision": "Approve the crayon crop as a stand-alone prop (same completion caveat as the card)."
+    },
+    "logo": {
+      "kind": "brand",
+      "character": null,
+      "label": "Kollectozam logo",
+      "file": "assets/brand/kollectozam_logo.png",
+      "approvedOriginal": "Approved Kollectozam logo as supplied (purple-and-white; exact filename not recorded in Notion)",
+      "extraction": "Use exactly as supplied. Scale only. Transparent PNG preferred.",
+      "palette": ["#6B3FA0", "#FFFFFF"],
+      "box": [520, 180],
+      "needsDecision": false
+    }
+  },
+  "notInPilot": {
+    "Momo": "momo_nature_guardian_character_sheet.png",
+    "Piko": "piko_s_kawaii_star_character_sheet.png",
+    "Bubu": "a_clean_bold_cartoon_chibi_mascot_illustration_on.png"
+  }
+}

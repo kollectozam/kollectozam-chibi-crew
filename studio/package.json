@@ -1,0 +1,12 @@
+{
+  "name": "kollectozam-chibi-crew-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "assets": "node tools/scan-assets.mjs && node tools/manifest.mjs s01e01",
+    "dev": "npx --yes hyperframes@0.10.40 preview",
+    "check": "npx --yes hyperframes@0.10.40 check",
+    "render:s01e01": "node tools/scan-assets.mjs && npx --yes hyperframes@0.10.40 render -f 30 -q delivery -o ../renders/s01e01/KZCC_S01E01_The_Card_That_Flew_Away.mp4",
+    "cover:s01e01": "node tools/scan-assets.mjs && node tools/cover.mjs covers/s01e01-cover.html ../renders/s01e01/KZCC_S01E01_cover.png"
+  }
+}

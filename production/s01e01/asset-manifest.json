@@ -1,0 +1,157 @@
+{
+  "episode": "s01e01",
+  "title": "The Card That Flew Away",
+  "generated": "by studio/tools/manifest.mjs",
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSeconds": 38,
+    "frames": 1140,
+    "audio": "none"
+  },
+  "renderState": "ANIMATIC (approved originals missing)",
+  "artwork": [
+    {
+      "slot": "zam-card",
+      "kind": "character",
+      "character": "Zam",
+      "file": "studio/assets/characters/zam_card.png",
+      "approvedOriginal": "zam_s_colorful_ninja_character_sheet.png",
+      "extraction": "Transparent cutout of one full-body Zam pose that holds the yellow treasure card, cropped from the approved sheet without retouching.",
+      "approval": "Notion: Kollectozam Chibi Crew — Colouring Book Vol. 1 (Approved character baseline; artworks approved 5 December 2026; direct-composite rule recorded 6 December 2026)",
+      "present": false,
+      "bytes": null,
+      "sha256": null,
+      "status": "MISSING — shot pending",
+      "openDecision": null
+    },
+    {
+      "slot": "zam-free",
+      "kind": "character",
+      "character": "Zam",
+      "file": "studio/assets/characters/zam_free.png",
+      "approvedOriginal": "zam_s_colorful_ninja_character_sheet.png",
+      "extraction": "Transparent cutout of a full-body Zam pose WITHOUT the card in hand, cropped from the approved sheet.",
+      "approval": "Notion: Kollectozam Chibi Crew — Colouring Book Vol. 1 (Approved character baseline; artworks approved 5 December 2026; direct-composite rule recorded 6 December 2026)",
+      "present": false,
+      "bytes": null,
+      "sha256": null,
+      "status": "MISSING — shot pending",
+      "openDecision": "If no approved Zam pose without the card exists, the user must approve either (a) a clean-plate removal of the card from one approved pose, or (b) keeping the card-holding pose and covering the hand with the flying prop at the moment of the gust."
+    },
+    {
+      "slot": "mimi-crayon",
+      "kind": "character",
+      "character": "Mimi",
+      "file": "studio/assets/characters/mimi_crayon.png",
+      "approvedOriginal": "mimi_the_magical_bunny_artist.png",
+      "extraction": "Transparent cutout of the full-body Mimi pose holding her giant crayon, cropped from the approved artwork without retouching.",
+      "approval": "Notion: Kollectozam Chibi Crew — Colouring Book Vol. 1 (Approved character baseline; artworks approved 5 December 2026; direct-composite rule recorded 6 December 2026)",
+      "present": false,
+      "bytes": null,
+      "sha256": null,
+      "status": "MISSING — shot pending",
+      "openDecision": null
+    },
+    {
+      "slot": "mimi-free",
+      "kind": "character",
+      "character": "Mimi",
+      "file": "studio/assets/characters/mimi_free.png",
+      "approvedOriginal": "mimi_the_magical_bunny_artist.png",
+      "extraction": "Transparent cutout of a full-body Mimi pose WITHOUT the crayon, cropped from the approved artwork.",
+      "approval": "Notion: Kollectozam Chibi Crew — Colouring Book Vol. 1 (Approved character baseline; artworks approved 5 December 2026; direct-composite rule recorded 6 December 2026)",
+      "present": false,
+      "bytes": null,
+      "sha256": null,
+      "status": "MISSING — shot pending",
+      "openDecision": "Same as zam-free: approve a crayon-free pose from the approved artwork, or a clean-plate edit of one approved pose."
+    },
+    {
+      "slot": "prop-card",
+      "kind": "prop",
+      "character": "Zam",
+      "file": "studio/assets/props/treasure_card.png",
+      "approvedOriginal": "zam_s_colorful_ninja_character_sheet.png",
+      "extraction": "Transparent crop of the yellow treasure card exactly as drawn in the approved Zam artwork. Never mirror it.",
+      "approval": "Notion: Kollectozam Chibi Crew — Colouring Book Vol. 1 (Approved character baseline; artworks approved 5 December 2026; direct-composite rule recorded 6 December 2026)",
+      "present": false,
+      "bytes": null,
+      "sha256": null,
+      "status": "MISSING — shot pending",
+      "openDecision": "Approve the card crop as a stand-alone prop (it is partly covered by Zam's hand in the original, so a small completion may be needed and must be approved)."
+    },
+    {
+      "slot": "prop-crayon",
+      "kind": "prop",
+      "character": "Mimi",
+      "file": "studio/assets/props/giant_crayon.png",
+      "approvedOriginal": "mimi_the_magical_bunny_artist.png",
+      "extraction": "Transparent crop of Mimi's giant crayon exactly as drawn in the approved artwork, laid horizontally (rotate, do not redraw).",
+      "approval": "Notion: Kollectozam Chibi Crew — Colouring Book Vol. 1 (Approved character baseline; artworks approved 5 December 2026; direct-composite rule recorded 6 December 2026)",
+      "present": false,
+      "bytes": null,
+      "sha256": null,
+      "status": "MISSING — shot pending",
+      "openDecision": "Approve the crayon crop as a stand-alone prop (same completion caveat as the card)."
+    },
+    {
+      "slot": "logo",
+      "kind": "brand",
+      "character": null,
+      "file": "studio/assets/brand/kollectozam_logo.png",
+      "approvedOriginal": "Approved Kollectozam logo as supplied (purple-and-white; exact filename not recorded in Notion)",
+      "extraction": "Use exactly as supplied. Scale only. Transparent PNG preferred.",
+      "approval": "Approved Kollectozam logo, to be used unmodified (Notion: Kollectables storefront baseline)",
+      "present": false,
+      "bytes": null,
+      "sha256": null,
+      "status": "MISSING — shot pending",
+      "openDecision": null
+    }
+  ],
+  "components": [
+    {
+      "item": "Kollectoland garden scenery (sky, hills, path, flowers, bushes, tree, branch)",
+      "source": "Original vector art drawn in code for this production: studio/lib/kz-stage.js",
+      "license": "Kollectozam-owned original work",
+      "approval": "Proposed. Needs user approval as the series' working setting."
+    },
+    {
+      "item": "Effects: wind lines, leaves, stars, hearts, thought bubble, glow, word stickers",
+      "source": "Original, studio/lib/kz-stage.js and styles/kz.css",
+      "license": "Kollectozam-owned original work",
+      "approval": "Proposed"
+    },
+    {
+      "item": "Typeface Baloo 2 (600, 800)",
+      "source": "studio/assets/fonts/ via @fontsource/baloo-2 (EkType)",
+      "license": "SIL Open Font License 1.1 (studio/assets/fonts/OFL-Baloo2.txt), commercial use permitted",
+      "approval": "Cleared by licence"
+    },
+    {
+      "item": "GSAP 3.15.1 animation runtime",
+      "source": "studio/lib/gsap.min.js via npm gsap",
+      "license": "GSAP standard no-charge licence (free, including commercial use)",
+      "approval": "Cleared by licence. Not embedded in the video output."
+    },
+    {
+      "item": "HyperFrames 0.10.40 renderer",
+      "source": "npm hyperframes (HeyGen)",
+      "license": "Apache-2.0",
+      "approval": "Tool only, not in the output"
+    },
+    {
+      "item": "Audio",
+      "source": "None (silent master)",
+      "license": "n/a",
+      "approval": "Silent master accepted per brief"
+    }
+  ],
+  "notUsedInThisEpisode": {
+    "Momo": "momo_nature_guardian_character_sheet.png",
+    "Piko": "piko_s_kawaii_star_character_sheet.png",
+    "Bubu": "a_clean_bold_cartoon_chibi_mascot_illustration_on.png"
+  }
+}

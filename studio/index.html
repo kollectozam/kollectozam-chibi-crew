@@ -1,0 +1,21 @@
+<!doctype html>
+<!-- Studio entry point. Mounts the episode currently in production.
+     Each episode is a self-contained composition file at the studio root. -->
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="lib/gsap.min.js"></script>
+    <style>html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#bfe6ff}</style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="studio" data-start="0" data-duration="38" data-width="1080" data-height="1920" data-fps="30">
+      <div id="ep-s01e01" data-composition-id="s01e01" data-composition-src="compositions/s01e01-the-card-that-flew-away.html"
+           data-start="0" data-duration="38" data-track-index="0"></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["studio"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>
